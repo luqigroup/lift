@@ -1,0 +1,21 @@
+{
+    "experiment_name": "regularizer",
+    "targets": "faces",
+    "methods": "softplus,pgd,lift",
+    "seeds": "0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29",
+    "channels": "32,64,128",
+    "summary_size": 64,
+    "norm": 0.5,
+    "offset": -5.3,
+    "epochs": 20,
+    "batch_size": 8,
+    "step_size": 0.0005,
+    "beta1": 0.5,
+    "beta2": 0.99,
+    "penalty": 5.0,
+    "validation_iterations": 100,
+    "test_iterations": 500,
+    "curve_seeds": "1,2,3,4,5",
+    "gpu_id": 0,
+    "phase": "train"
+}

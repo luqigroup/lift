@@ -1,0 +1,19 @@
+{
+    "experiment_name": "classification",
+    "targets": "cifar10",
+    "methods": "lift,softplus,pgd,sivaprasad",
+    "seeds": "0,1,2,3,4",
+    "hidden_size": 800,
+    "n_hidden": 3,
+    "summary_sizes": "64,64,64",
+    "n_reference": 64,
+    "batch_size": 64,
+    "epochs": 40,
+    "patience": 8,
+    "step_size_lift": 0.001,
+    "step_size_softplus": 0.001,
+    "step_size_pgd": 0.0003,
+    "step_size_sivaprasad": 0.0001,
+    "gpu_id": 0,
+    "phase": "train"
+}

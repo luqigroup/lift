@@ -1,0 +1,13 @@
+{
+    "experiment_name": "cost",
+    "targets": "density,hepmass,regularizer",
+    "methods": "pgd,softplus,lift",
+    "seeds": "0",
+    "batch_size": 256,
+    "summary_size": 64,
+    "first_iterations": 10,
+    "n_iterations": 30,
+    "n_measurements": 3,
+    "gpu_id": 0,
+    "phase": "train"
+}

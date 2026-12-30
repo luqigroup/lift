@@ -1,0 +1,20 @@
+{
+    "experiment_name": "tabular",
+    "targets": "power,hepmass,miniboone",
+    "methods": "pgd,softplus,lift",
+    "seeds": "0,1,2",
+    "offset": -2.0,
+    "n_iterations": 4000,
+    "step_size": 0.001,
+    "warm_up": 1000,
+    "flow_hidden_size": 96,
+    "flow_step_size": 0.005,
+    "flow_steps_before": 1000,
+    "flow_steps_after": 1000,
+    "max_flow_steps": 30,
+    "max_divergence": 0.1,
+    "n_check": 256,
+    "n_samples_held_out": 8192,
+    "gpu_id": 0,
+    "phase": "train"
+}

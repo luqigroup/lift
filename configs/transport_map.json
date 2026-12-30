@@ -1,0 +1,19 @@
+{
+    "experiment_name": "transport_map",
+    "targets": "shared",
+    "methods": "pgd,softplus,lift",
+    "seeds": "0,1,2,3,4,5,6,7,8,9",
+    "n_iterations": 4000,
+    "batch_size": 256,
+    "step_size": 0.001,
+    "eps": 1e-12,
+    "max_norm": 100.0,
+    "hidden_size": 128,
+    "hidden_data_size": 64,
+    "n_hidden": 4,
+    "summary_size": 192,
+    "evaluate_every": 100,
+    "n_samples": 2048,
+    "gpu_id": 0,
+    "phase": "train"
+}
